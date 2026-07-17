@@ -1,0 +1,15 @@
+# Python / Backend
+venv/
+__pycache__/
+*.pyc
+.env
+uploads/
+*.db
+*.duckdb
+
+# Frontend (if not caught by frontend/.gitignore)
+node_modules/
+.next/
+out/
+build/
+.DS_Store
