@@ -19,3 +19,5 @@ google-auth
 google-auth-oauthlib
 python-multipart
 markdown
+langchain-groq
+python-dotenv
